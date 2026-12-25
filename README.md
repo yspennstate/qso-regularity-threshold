@@ -1,5 +1,7 @@
 # On the regularity threshold of uniformly positive quadratic stochastic operators
 
+Zenodo: [doi:10.5281/zenodo.24187626](https://doi.org/10.5281/zenodo.24187626) (all versions).
+
 Yitzchak Shmalo
 
 This repository contains a paper on quadratic stochastic operators on the simplex whose heredity coefficients are
